@@ -5,26 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
-    <main>
-        <div>
-            <h2 class="title">To Do List</h2>
-            <input id="input" type="text">
-            <button id="button_add"> Add </button>
+    <container class="base">
+
+        <h1 class="text">To Do List</h1>
+        <div class="add">
+            <input type="text" id="new_task">
+            <button id="add-button" class="add-button1"><span class="text">Add</span></button>
         </div>
-        <div>
-            <h4>Task List</h4>
-            <div id="tasks">
-                <!-- некоторые цели -->
-            </div>
-            <div class="counter">
-                <p> Complited: <span id="comp_task">0</span></p>
-                <p>|</p>
-                <p> Uncomplited: <span id="uncomp_task">0</span> </p>
-            </div>
+        <h3 class="text">Task List</h3>
+
+        <div class="taskList1" id="taskList">
         </div>
-    </main>
+
+        <div class="line"></div>
+        <div class="foot">
+            <p class="text">Completed: <span id="num-plus">0</span> | </p>
+            <p class="text"> Uncompleted: <span id="num-minus">0</span></p>
+        </div>
+    </container>
     <script src="script.js"></script>
 </body>
 </html>

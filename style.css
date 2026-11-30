@@ -1,4 +1,95 @@
-.cheked{
-    text-decoration: line-through;
+/* Простой сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: 'Redaction 50', Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+/* Карточка со списком */
+.base {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+h3 {
+    margin-bottom: 8px;
+}
+
+/* Поле ввода + кнопка Add */
+.add {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+#new_task {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #222;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Строка задачи */
+.task {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-text-1 {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.delete-button { background: #c0392b; }
+.edit-button { background: #2980b9; }
+
+/* Линия и счётчики внизу */
+.line {
+    height: 1px;
+    background: #ddd;
+    margin: 16px 0;
+}
+
+.foot {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+} 
